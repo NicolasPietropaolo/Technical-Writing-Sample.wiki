@@ -1,10 +1,10 @@
 # Table of Contents
-1. [Columns](#Columns)
+1. [Tables](#Tables)
 2. [Additional Information](#Additional-Information)
 3. [Contact Information](#Contact-Information)
 
 
-# Columns
+# Tables
 
 Here is my text
 
