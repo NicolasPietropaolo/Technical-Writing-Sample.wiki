@@ -1,10 +1,10 @@
 # Table of Contents
-1. [Columns](#Heading-1)
-2. [Additional Information](#Heading-2)
-3. [Contact Information](#Heading-3)
+1. [Columns](#Columns)
+2. [Additional Information](#Additional-Information)
+3. [Contact Information](#Contact-Information)
 
 
-# Heading 1
+# Columns
 
 Here is my text
 
@@ -21,9 +21,9 @@ Here is my text
 ![image](https://github.com/NicolasPietropaolo/Technical-Writing-Sample/blob/main/computer.jpg)
 
 
-## Heading 2
+## Additional Information
 
-### Heading 3
+### Contact Information
 
 Welcome to the Technical-Writing-Sample wiki!
 
