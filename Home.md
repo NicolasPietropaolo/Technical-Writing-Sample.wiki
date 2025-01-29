@@ -1,6 +1,6 @@
 # Table of Contents
 1. [Tables](#Tables)
-2. [Additional Information](#Additional-Information)
+2. [Additional Information - YouTube Video](#Additional-Information---YouTube-Video)
 3. [Contact Information](#Contact-Information)
 
 
@@ -30,7 +30,14 @@ Table 2: Analysis of Computers
 </div> 
 
 
-## Additional Information
+## Additional Information - YouTube Video
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=qfUZBKDh9BY"> 
+		<img src="https://img.youtube.com/vi/qfUZBKDh9BY/0.jpg" style="width:80%;"> 
+	</a> 
+</div>
+
 
 ### Contact Information
 
