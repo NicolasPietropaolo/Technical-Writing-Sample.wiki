@@ -1,17 +1,31 @@
 # Table of Contents
-1. [Tables](#Tables)
-2. [Additional Information - YouTube Video](#Additional-Information---YouTube-Video)
-3. [Contact Information](#Contact-Information)
+1. [Concept](#Concept)
+2. [Task](#Task)
+3. [Additional Information - YouTube Video](#Additional-Information---YouTube-Video)
+4. [Contact Information](#Contact-Information)
 
 
-# Tables
+## Concept
 
-More Information on Computers can be found below.
+### Summary
+This documentation provides a brief overview on Computer Systems and an additional video resource with more detailed information. 
+
+### Markup Language Templates
+
+To make your work easier, there are several templates that represent the different information types, please find the template used to present information in this documentation below.
 
 Table 1: Markup Language Table Syntax
 | col1 | col2| col3 |
 --- | --- | ---
 | col1 text | col2 text| col3 text |
+
+
+
+## Task
+
+### Summary
+
+This section provides a description of the important topics and components of computers at a high level.
 
 Table 2: Analysis of Computers
 
@@ -32,6 +46,8 @@ Table 2: Analysis of Computers
 
 ## Additional Information - YouTube Video
 
+If you would like to explore computers further, please click the photograph below to access additional video content on computer systems.
+
 <div align="left"> 
 	<a href="https://www.youtube.com/watch?v=qfUZBKDh9BY"> 
 		<img src="https://img.youtube.com/vi/qfUZBKDh9BY/0.jpg" style="width:80%;"> 
@@ -39,9 +55,9 @@ Table 2: Analysis of Computers
 </div>
 
 
-### Contact Information
+## Contact Information
 
-Welcome to the Technical-Writing-Sample wiki!
+Please reach out via email if you would like more resources on computers and if you have any questions or clarifications.
 
 [nicolaspi2930@gmail.com](mailto:nicolaspi2930@gmail.com)
 
