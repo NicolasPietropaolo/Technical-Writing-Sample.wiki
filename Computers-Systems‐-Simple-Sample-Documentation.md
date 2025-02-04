@@ -10,11 +10,11 @@
 ### Summary
 This documentation provides a brief overview on Computer Systems and an additional video resource with more detailed information. 
 
-### Markup Language Templates
+### Markdown Language Templates
 
 To make your work easier, there are several templates that represent the different information types, please find the template used to present information in this documentation below.
 
-Table 1: Markup Language Table Syntax
+Table 1: Markdown Language Table Syntax
 | col1 | col2| col3 |
 --- | --- | ---
 | col1 text | col2 text| col3 text |
